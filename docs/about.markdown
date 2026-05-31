@@ -1,18 +1,16 @@
 ---
 layout: page
-title: About
+title: 
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Experienced IT professional specializing in cloud infrastructure, DevOps and modern software delivery practices. Passionate about designing secure, scalable and maintainable systems.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
-
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+Linkedin: [Linkedin]
 
 
-[jekyll-organization]: https://github.com/jekyll
+[google]: https://google.com
+[Linkedin]: https://www.linkedin.com/in/maciej-lakomy-a8530659/
+
+
+
